@@ -1,4 +1,51 @@
 month,brand,id,name,prev_sales,prev_median_usd,sales,median_usd,change
+2026-11,penn,penn-senator-113h,Penn Senator 113H,50,48.00,56,50.00,0.0418
+2026-11,penn,penn-senator-114h,Penn Senator 114H,32,59.84,38,67.00,0.1197
+2026-11,penn,penn-peer-209,Penn Peer 209,29,19.99,33,19.00,-0.0495
+2026-11,penn,penn-peerless-9,Penn Peerless 9,19,24.99,29,21.00,-0.1597
+2026-11,penn,penn-squidder-140,Penn Squidder 140,17,45.00,25,31.50,-0.3000
+2026-11,penn,penn-jigmaster-500,Penn Jigmaster 500,36,29.97,20,28.50,-0.0490
+2026-11,penn,penn-senator-112h,Penn Senator 112H,14,50.00,15,51.00,0.0200
+2026-11,penn,penn-senator-113,Penn Senator 113,11,70.00,15,45.00,-0.3571
+2026-11,penn,penn-peer-309,Penn Peer 309,8,22.48,14,29.95,0.3326
+2026-11,penn,penn-peer-109,Penn Peer 109,18,19.99,13,26.00,0.3007
+2026-11,penn,penn-international-50sw,Penn International 50SW,9,400.00,12,257.50,-0.3562
+2026-11,penn,penn-levelmatic-940,Penn Levelmatic 940,6,42.59,12,50.50,0.1857
+2026-11,penn,penn-senator-114,Penn Senator 114,7,79.88,12,51.50,-0.3553
+2026-11,penn,penn-senator-6-0,Penn Senator 6/0,18,49.50,12,53.50,0.0809
+2026-11,penn,penn-senator-9-0,Penn Senator 9/0,8,73.50,12,85.00,0.1564
+2026-11,penn,penn-spinfisher-704z,Penn Spinfisher 704Z,11,79.99,11,59.88,-0.2514
+2026-11,penn,penn-gti-330,Penn GTi 330,14,44.78,10,39.00,-0.1291
+2026-11,penn,penn-mariner-49,Penn Mariner 49,7,21.99,10,26.50,0.2051
+2026-11,penn,penn-international-30tw,Penn International 30TW,8,298.50,9,350.00,0.1725
+2026-11,penn,penn-long_beach-65,Penn Long Beach 65,8,20.00,9,14.50,-0.2750
+2026-11,penn,penn-senator-4-0,Penn Senator 4/0,17,36.00,9,30.00,-0.1667
+2026-11,penn,penn-delmar-285,Penn Delmar 285,16,14.99,8,15.00,0.0003
+2026-11,penn,penn-leveline-350,Penn Leveline 350,6,19.81,8,18.99,-0.0411
+2026-11,penn,penn-senator-12-0,Penn Senator 12/0,5,239.00,8,223.25,-0.0659
+2026-11,penn,penn-gti-320,Penn GTi 320,19,35.50,6,37.48,0.0558
+2026-11,penn,penn-international-965,Penn International 965,8,140.08,6,173.75,0.2403
+2026-11,penn,penn-mariner-349,Penn Mariner 349,6,38.98,6,99.99,1.5655
+2026-11,penn,penn-senator-113hlw,Penn Senator 113HLW,6,84.54,6,62.50,-0.2608
+2026-11,penn,penn-spinfisher-704,Penn Spinfisher 704,10,34.99,6,44.50,0.2718
+2026-11,penn,penn-senator-3-0,Penn Senator 3/0,7,20.00,5,22.00,0.1000
+2026-11,abu_garcia,abu_garcia-ambassadeur-5000,Abu Garcia Ambassadeur 5000,107,39.99,94,35.00,-0.1248
+2026-11,abu_garcia,abu_garcia-ambassadeur-5500c,Abu Garcia Ambassadeur 5500C,69,39.99,56,43.50,0.0878
+2026-11,abu_garcia,abu_garcia-ambassadeur-6000,Abu Garcia Ambassadeur 6000,36,42.98,37,59.99,0.3959
+2026-11,abu_garcia,abu_garcia-ambassadeur-5000c,Abu Garcia Ambassadeur 5000C,45,50.00,36,39.97,-0.2006
+2026-11,abu_garcia,abu_garcia-ambassadeur-2500c,Abu Garcia Ambassadeur 2500C,30,149.99,23,140.00,-0.0666
+2026-11,abu_garcia,abu_garcia-ambassadeur-5000d,Abu Garcia Ambassadeur 5000D,21,59.99,20,58.50,-0.0249
+2026-11,abu_garcia,abu_garcia-ambassadeur-6500c,Abu Garcia Ambassadeur 6500C,32,63.00,20,53.00,-0.1587
+2026-11,abu_garcia,abu_garcia-ambassadeur-5500,Abu Garcia Ambassadeur 5500,23,60.00,15,142.50,1.3750
+2026-11,abu_garcia,abu_garcia-ambassadeur-7000,Abu Garcia Ambassadeur 7000,12,89.98,15,70.00,-0.2220
+2026-11,abu_garcia,abu_garcia-ambassadeur-4600c,Abu Garcia Ambassadeur 4600C,13,59.95,13,65.00,0.0842
+2026-11,abu_garcia,abu_garcia-ambassadeur-6000c,Abu Garcia Ambassadeur 6000C,13,40.00,11,44.99,0.1248
+2026-11,abu_garcia,abu_garcia-ambassadeur-6500,Abu Garcia Ambassadeur 6500,8,156.94,11,109.99,-0.2992
+2026-11,abu_garcia,abu_garcia-ambassadeur-4500c,Abu Garcia Ambassadeur 4500C,11,99.99,10,64.50,-0.3549
+2026-11,abu_garcia,abu_garcia-ambassadeur-5600c,Abu Garcia Ambassadeur 5600C,15,49.99,10,62.50,0.2503
+2026-11,abu_garcia,abu_garcia-ambassadeur-6500cl3,Abu Garcia Ambassadeur 6500CL3,5,59.95,8,53.09,-0.1144
+2026-11,abu_garcia,abu_garcia-ambassadeur-5500s,Abu Garcia Ambassadeur 5500S,5,29.99,7,29.99,0.0000
+2026-11,abu_garcia,abu_garcia-ambassadeur-6500s,Abu Garcia Ambassadeur 6500S,6,30.99,7,37.00,0.1937
 2026-10,penn,penn-senator-113h,Penn Senator 113H,36,53.50,46,48.00,-0.1028
 2026-10,penn,penn-jigmaster-500,Penn Jigmaster 500,33,27.00,36,29.97,0.1100
 2026-10,penn,penn-senator-114h,Penn Senator 114H,23,50.00,32,59.84,0.1968
